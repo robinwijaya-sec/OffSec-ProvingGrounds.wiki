@@ -1,4 +1,4 @@
-# [Box Name] — Pentest SOP
+# ColdBoxEasy — Pentest SOP
 
 **Target:** 
 **OS:** 
@@ -16,6 +16,22 @@
 
 ## 2. Active scanning
 [ ] nmap -sC -sV -p- -oA initial <IP>
+sudo nmap -sC -sV 192.168.205.239                                       
+
+Starting Nmap 7.98 ( https://nmap.org ) at 2026-12-22 23:17 -0500
+Nmap scan report for 192.168.205.239
+Host is up (0.18s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+80/tcp open  http    Apache httpd 2.4.18 ((Ubuntu))
+|_http-generator: WordPress 4.1.31
+|_http-server-header: Apache/2.4.18 (Ubuntu)
+|_http-title: ColddBox | One more machine
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+Nmap done: 1 IP address (1 host up) scanned in 13.34 seconds
+
+
 [ ] Full port list recorded
 [ ] Service versions noted
 [ ] Web fingerprint (httpx/whatweb)
